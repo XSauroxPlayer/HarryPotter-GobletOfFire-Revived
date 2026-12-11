@@ -1,0 +1,13 @@
+# the game and everything made from it
+*.zip
+*.7z
+*.iso
+cd_images/
+game/
+dist/
+decomp/
+ghidra_project/
+scratch/
+wrapper/build/
+launcher/build/
+tools/__pycache__/
